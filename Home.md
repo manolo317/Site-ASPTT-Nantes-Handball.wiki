@@ -11,6 +11,7 @@ Ce Bundle gère la partie « Blog » du site, il est constitué de trois entité
 * « PostCategory » (catégorie « Handball » et « Club »).
 * « Seo » pour le référencement. 
 La partie administration est composée d’un CRUD, le PostRepository contient des méthodes permettant de trier les « Posts » par catégorie, par date et de s’assurer qu’ils soient validés pour être afficher.
+[[https://github.com/manolo317/fil-rouge/blob/dev/images-wiki/post.png|alt=bdd eventbundle]]
 
 ## InfoBundle :
 Il s’occupe de l’édition des pages d’informations du site (« Histoire du club », « Charte » et « Edito ») avec ses entités associés et un CRUD avec seulement les méthodes Update et Read.
