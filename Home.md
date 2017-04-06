@@ -15,6 +15,7 @@ La partie administration est composée d’un CRUD, le PostRepository contient d
 
 ## InfoBundle :
 Il s’occupe de l’édition des pages d’informations du site (« Histoire du club », « Charte » et « Edito ») avec ses entités associés et un CRUD avec seulement les méthodes Update et Read.
+[[https://github.com/manolo317/fil-rouge/blob/dev/images-wiki/info.png|alt=bdd infobundle]]
 
 ## PlaceBundle :
 Il permet de gérer les gymnases, entité « Place » et est en relation avec les modules Planning et Team (cf. schéma), pour associer des lieux aux matchs et entrainements. Il contient un CRUD.
@@ -39,6 +40,7 @@ Côté administration, on a utilisé le bundle FOSUserBundle, qui sécurise la p
 La partie membres du club contient deux entités :
 * « User » : le membre du club, lié ou non à une équipe. Gérer par un CRUD
 * « Position » : le rôle d’un membre dans le club (on peut en avoir plusieurs). Possibilité d’ajouter un rôle avec un CRUD.
+[[https://github.com/manolo317/fil-rouge/blob/dev/images-wiki/bdd.png|alt=bdd]]
 
 
 
